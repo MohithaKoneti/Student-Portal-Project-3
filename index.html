@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        
+<header>
+    <h2>Student Management Portal</h2>
+
+    <button id="menuBtn" class="menu-btn">
+        ☰
+    </button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#register">Registration</a>
+        <a href="#gpa">GPA Calculator</a>
+        <a href="#search">Search Student</a>
+    </nav>
+</header>
+
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Student Management Portal</h1>
+        <p>Manage your academic information easily.</p>
+    </section>
+
+
+    <!-- Registration Section -->
+    <section id="register">
+        <h2>Student Registration</h2>
+
+        <form id="studentForm">
+
+            <input type="text" id="name"
+                placeholder="Student Name">
+
+            <input type="text" id="roll"
+                placeholder="Roll Number">
+
+            <input type="email" id="email"
+                placeholder="Email Address">
+
+            <input type="text" id="course"
+                placeholder="Course Name">
+
+            <button type="submit">Register Student</button>
+
+            <p id="formMessage"></p>
+
+        </form>
+    </section>
+
+
+    <!-- GPA Calculator Section -->
+    <section id="gpa">
+        <h2>GPA Calculator</h2>
+
+        <input type="number" class="grade"
+            placeholder="Subject 1">
+
+        <input type="number" class="grade"
+            placeholder="Subject 2">
+
+        <input type="number" class="grade"
+            placeholder="Subject 3">
+
+        <input type="number" class="grade"
+            placeholder="Subject 4">
+
+        <input type="number" class="grade"
+            placeholder="Subject 5">
+
+        <button id="calculateBtn">Calculate GPA</button>
+
+        <h3 id="gpaResult"></h3>
+    </section>
+
+
+    <!-- Search Student Section -->
+    <section id="search">
+        <h2>Search Student</h2>
+
+        <input type="text" id="searchInput"
+            placeholder="Enter Name or Roll Number">
+
+        <button id="searchBtn">Search</button>
+
+        <div id="searchResult"></div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Student Management Portal | 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
